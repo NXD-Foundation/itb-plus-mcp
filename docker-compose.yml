@@ -1,0 +1,14 @@
+services:
+  itb-mcp:
+    # existing build and environment settings
+    expose:
+      - "3000"
+    networks:
+      - default
+      - nginx_proxy
+
+networks:
+  default:
+  nginx_proxy:
+    external: true
+    name: ACTUAL_NGINX_NETWORK_NAME
